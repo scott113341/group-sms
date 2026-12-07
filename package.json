@@ -27,7 +27,7 @@
     "@types/pg": "8.x",
     "@types/tape": "5.x",
     "oxfmt": "0.81.x",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.96.0",
     "tape": "5.x",
     "typescript": "7.x"
   },
