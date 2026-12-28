@@ -12,7 +12,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@koa/router": "15.x",
+    "@koa/router": "16.x",
     "chatcommand-parser": "0.1.x",
     "dedent-js": "1.x",
     "koa": "3.x",
