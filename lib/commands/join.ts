@@ -22,7 +22,7 @@ export default async ({
     const result = await withPgClient((client) => {
       return client.query(
         `
-        insert into groups
+        insert into groups(group_id, person_id)
         select group_id, person_id from (values ($1, $2)) new_group(group_id, person_id)
         left join people on new_group.group_id = people.id
         where people.id is null
