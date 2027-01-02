@@ -1,3 +1,4 @@
+import { toGsm7 } from "./gsm7.ts";
 import client from "./twilio-client.ts";
 
 type SendSmsOptions = {
@@ -16,7 +17,7 @@ export default async ({
 
   const promises = numbers.map(async (number) => {
     const args = {
-      body: message,
+      body: toGsm7(message),
       to: number,
       from: from,
     };
